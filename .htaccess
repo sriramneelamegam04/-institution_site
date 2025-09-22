@@ -1,0 +1,41 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteBase /frontend/
+
+# index.php
+RewriteRule ^$ index.php [L]
+
+# about.php
+RewriteRule ^about/?$ about.php [L]
+
+# career.php
+RewriteRule ^career/?$ career.php [L]
+
+# contact.php
+RewriteRule ^contact/?$ contact.php [L]
+
+# enrolment.php
+RewriteRule ^enrolment/?$ enrolment.php [L]
+
+# events.php
+RewriteRule ^events/?$ events.php [L]
+
+# faq.php
+RewriteRule ^faq/?$ faq.php [L]
+
+# gallery.php
+RewriteRule ^gallery/?$ gallery.php [L]
+
+# programs.php
+RewriteRule ^programs/?$ programs.php [L]
+
+# login.php
+RewriteRule ^login/?$ login.php [L]
+
+# dashboard.php
+RewriteRule ^dashboard/?$ dashboard.php [L]
+
+# Fallback: if no file or directory match, go to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
